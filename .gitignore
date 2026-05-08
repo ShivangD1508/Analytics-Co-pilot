@@ -1,0 +1,30 @@
+# Secrets
+.env
+
+# Scraped corpus & local vector store (regenerable)
+data/raw_pages/
+chroma_db/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code user-local settings
+.claude/settings.local.json
+
+# OS
+Thumbs.db
+.DS_Store

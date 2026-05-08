@@ -1,0 +1,12 @@
+# Analytics Co-pilot — Python 3.14
+# Pins are conservative-recent. If a wheel is missing for 3.14 on Windows,
+# stop and report — do not silently swap versions.
+
+beautifulsoup4==4.12.3
+requests==2.32.3
+langchain-text-splitters==0.3.2
+openai==1.109.1
+chromadb==1.5.9
+streamlit==1.40.2
+python-dotenv==1.0.1
+tiktoken==0.12.0

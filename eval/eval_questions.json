@@ -1,0 +1,122 @@
+[
+  {
+    "category": "values",
+    "question": "Why does PostHog exist?",
+    "expected_topics": ["product engineers", "build"],
+    "expected_sources_contain": ["why-does-posthog-exist"]
+  },
+  {
+    "category": "values",
+    "question": "What does 'why not now' mean at PostHog?",
+    "expected_topics": ["proactively", "ownership"],
+    "expected_sources_contain": ["values"]
+  },
+  {
+    "category": "engineering",
+    "question": "How does PostHog organize engineering teams?",
+    "expected_topics": ["small teams", "engineers"],
+    "expected_sources_contain": ["small-teams"]
+  },
+  {
+    "category": "engineering",
+    "question": "What does the developer experience team do?",
+    "expected_topics": ["tooling", "build"],
+    "expected_sources_contain": ["developer-experience"]
+  },
+  {
+    "category": "engineering",
+    "question": "What is PostHog's engineering philosophy?",
+    "expected_topics": ["engineers", "ship"],
+    "expected_sources_contain": ["world-class-engineering"]
+  },
+  {
+    "category": "product",
+    "question": "How does PostHog decide what products to build?",
+    "expected_topics": ["product"],
+    "expected_sources_contain": ["which-products"]
+  },
+  {
+    "category": "product",
+    "question": "Why does PostHog keep prices low?",
+    "expected_topics": ["price", "customers"],
+    "expected_sources_contain": ["low-prices"]
+  },
+  {
+    "category": "ops",
+    "question": "What is PostHog's approach to security?",
+    "expected_topics": ["security"],
+    "expected_sources_contain": ["security"]
+  },
+  {
+    "category": "ops",
+    "question": "How does PostHog handle support and incidents?",
+    "expected_topics": ["incident", "support"],
+    "expected_sources_contain": ["support"]
+  },
+  {
+    "category": "compensation",
+    "question": "What's PostHog's approach to compensation?",
+    "expected_topics": ["compensation", "equity"],
+    "expected_sources_contain": ["compensation"]
+  },
+  {
+    "category": "compensation",
+    "question": "Does PostHog give employees equity?",
+    "expected_topics": ["equity", "options"],
+    "expected_sources_contain": ["compensation"]
+  },
+  {
+    "category": "compensation",
+    "question": "What is PostHog's severance policy?",
+    "expected_topics": ["severance"],
+    "expected_sources_contain": ["compensation"]
+  },
+  {
+    "category": "remote-work",
+    "question": "Is PostHog a remote company?",
+    "expected_topics": ["remote"],
+    "expected_sources_contain": ["culture"]
+  },
+  {
+    "category": "remote-work",
+    "question": "How do PostHog employees get together in person?",
+    "expected_topics": ["offsite"],
+    "expected_sources_contain": ["offsites"]
+  },
+  {
+    "category": "hiring",
+    "question": "How does PostHog approach building its team?",
+    "expected_topics": ["team", "hire"],
+    "expected_sources_contain": ["strong-team"]
+  },
+  {
+    "category": "structure",
+    "question": "What does 'wide company with small teams' mean?",
+    "expected_topics": ["small teams", "wide"],
+    "expected_sources_contain": ["wide-company"]
+  },
+  {
+    "category": "tooling",
+    "question": "How does PostHog use GitHub?",
+    "expected_topics": ["github", "code"],
+    "expected_sources_contain": ["github"]
+  },
+  {
+    "category": "story",
+    "question": "How did PostHog get started?",
+    "expected_topics": ["started", "y combinator"],
+    "expected_sources_contain": ["story"]
+  },
+  {
+    "category": "customer-focus",
+    "question": "How does PostHog make users happy?",
+    "expected_topics": ["users", "customer"],
+    "expected_sources_contain": ["making-users-happy"]
+  },
+  {
+    "category": "people",
+    "question": "How does career progression work at PostHog?",
+    "expected_topics": ["career", "progression"],
+    "expected_sources_contain": ["career-progression"]
+  }
+]
